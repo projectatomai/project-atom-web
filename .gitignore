@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+video-templates/fixtures/
+video-templates/template/build/

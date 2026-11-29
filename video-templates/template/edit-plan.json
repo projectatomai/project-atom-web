@@ -1,0 +1,18 @@
+{
+  "format": {"width":1920,"height":1080,"fps":24,"total_frames":96},
+  "safe_margin_px":{"x":96,"y":54},
+  "colors":{"ink":"#0e0e0e","paper":"#ececea","orange":"#f58025"},
+  "fonts":{
+    "text":[{"path":"/System/Library/Fonts/HelveticaNeue.ttc","style":"Medium"},{"path":"/System/Library/Fonts/Supplemental/Arial.ttf"},{"path":"/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"}],
+    "display":[{"path":"/System/Library/Fonts/HelveticaNeue.ttc","style":"Bold"},{"path":"/System/Library/Fonts/Supplemental/Arial Bold.ttf"},{"path":"/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"}]
+  },
+  "source":{"v5":"fixtures/demo.mp4","v5_fps":24},
+  "captions":{"burn_in":true,"bottom_px":92,"size_px":46},
+  "disclosure":{"illustrative_label":true,"text":"ILLUSTRATIVE SCENE","applies_to":["take","cutaway"]},
+  "audio":{"dialogue_stem":"fixtures/dialogue.wav","music":"fixtures/music.wav","join_fade_ms":12,"loudness_lufs":-16,"music_gain_db":-18,"music_start_sec":0},
+  "scenes":[
+    {"id":"title","type":"title","frames":24,"text":"Build useful things","accent_word":"useful"},
+    {"id":"demo-take","type":"take","frames":24,"take":"fixtures/demo.mp4","take_in_sec":0,"v5_frame":0,"speaker":"Demo","line":"Replace this clip with licensed footage."},
+    {"id":"outro","type":"end","frames":48,"logo":"assets/atom-lockup.webp","orbit_animation":true,"text":"projectatom.ai","accent_suffix":".ai","logo_w":720}
+  ]
+}

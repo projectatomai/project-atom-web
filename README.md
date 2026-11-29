@@ -32,3 +32,7 @@ source or installers, integrations, service credentials, form processing,
 donation and store operations, private APIs, accounts, admin tools, user
 records, analytics, or binary assets. External links and out-of-scope pages
 can still be visited as independent destinations.
+
+## Video templates
+
+See the [Project ATOM video template kit](video-templates/) for the Ask Anybody renderer and original logo artwork.
